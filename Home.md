@@ -1,4 +1,4 @@
-# Welcome to the script.lightmanager wiki!
+# Welcome to the Kodi LightManager wiki!
 
 To use this plugin, you'll have to install and test [lightmanager-c-ext](https://github.com/curzon01/light-manager-c-ext) first.<br>
 lightmanager-c-ext makes communication with jBMedia's Lightmanager possible.
