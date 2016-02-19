@@ -17,6 +17,7 @@ After that, the add-on should be installed and ready to be setup.
 Go to the Lightmanager setup page, and add the lights/devices you want to control.<br>
 The first device is setup as a dummy.<br>
 If you want to add a device, enter a name for your device in the last "name" field. The other settings that are required will become visible when the name-field is no longer empty.
+You can set a maximum of 26 devices and scenes.
 
 In the "General Settings" tab, browse to the location of your lightmanager executable (created when installing [lightmanager-c-ext](https://github.com/curzon01/light-manager-c-ext))<br>
 If you're required to use "sudo" when running the lightmanager executable (to access USB devices), also set your sudo password.<br>
