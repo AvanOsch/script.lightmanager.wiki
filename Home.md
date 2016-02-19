@@ -21,7 +21,7 @@ You can set a maximum of 26 devices and scenes.
 
 In the "General Settings" tab, browse to the location of your lightmanager executable (created when installing [lightmanager-c-ext](https://github.com/curzon01/light-manager-c-ext))<br>
 If you're required to use "sudo" when running the lightmanager executable (to access USB devices), also set your sudo password.<br>
-You can check if the add-on works without a password. You will get a notification if it does not work.<br>
+You can check if the add-on works without a password. You will get a notification if it does not.<br>
 If you have any FS20 devices, enter your housecode in the appropriate field.
 
 ### Shortcut
