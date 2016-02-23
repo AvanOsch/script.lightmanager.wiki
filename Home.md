@@ -4,6 +4,7 @@ To use this plugin, you'll have to install and test [lightmanager-c-ext](https:/
 lightmanager-c-ext makes communication with jBMedia's Lightmanager possible.
 
 Once lightmanager-c-ext is installed and working, you can proceed to install this add-on in Kodi, so you can setup and control your LightManager devices from within Kodi.
+![LightManager Screenshot](http://www.avanosch.nl/projects/lightmanager/lightmanager.png)
 
 ### Installation
 Download the zip file for this add-on and rename it to "script.lightmanager.zip" (remove "-master" from the name)<br>
